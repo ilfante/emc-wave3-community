@@ -4,13 +4,21 @@
 
 *Grafica illustrativa del progetto, non una fotografia del sistema installato. La compatibilità con CarPlay non è ancora stata verificata separatamente.*
 
-Progetto indipendente e non ufficiale per l'infotainment AutoAI M01 con Android 9. Due applicazioni Android per rendere utilizzabili i comandi multimediali del volante e la luminosità del quadro strumenti senza sostituire il firmware OEM.
+Progetto di ricerca open source, indipendente, non ufficiale e in continua evoluzione, dedicato all'esplorazione delle potenzialità dell'infotainment AutoAI M01 con Android 9 della EMC Wave 3 / Kaiyi X3 Pro. Le prime applicazioni riguardano i comandi multimediali del volante e la luminosità del quadro strumenti, senza sostituire il firmware OEM.
 
 [English — full documentation](README.md) · [Risultati tecnici](docs/technical-findings.it.md) · [Compilazione e installazione](docs/install.it.md) · [Attività future](docs/open-issues.it.md)
 
-## Perché questo repository
+## La visione del progetto — un punto di partenza, non di arrivo
 
-Dopo mesi di tentativi sono state individuate alcune soluzioni che altri proprietari potrebbero altrimenti dover riscoprire. Qui condividiamo il nostro codice sorgente, la procedura di compilazione locale e le interfacce rilevate, con il supporto di ChatGPT e Codex. Il progetto è destinato a chi lavora sui propri dispositivi; non garantisce compatibilità universale.
+Questo progetto non ha un elenco prestabilito di funzionalità né un traguardo definitivo. Il suo obiettivo più ampio è scoprire, documentare e rendere accessibili, dove tecnicamente possibile e in condizioni di sicurezza, le interfacce, i servizi, gli eventi, i parametri e le funzionalità già presenti nell'infotainment della Wave 3.
+
+Le prime due applicazioni sono esempi concreti: risolvere piccoli problemi quotidiani e aggiungere qualche funzionalità utile. Non rappresentano il fine ultimo del progetto. Condividendo le analisi, le mappe delle interfacce, le procedure riproducibili e il codice sorgente originale, vogliamo offrire a proprietari e sviluppatori una base da cui partire per creare nuove integrazioni, automazioni e personalizzazioni.
+
+Ogni scoperta può diventare il punto di partenza per quella successiva, aprendo strade a cui oggi magari non abbiamo ancora pensato. In questo senso, l'unico limite è la fantasia, nel rispetto dei vincoli reali dell'hardware, del firmware, della compatibilità e della sicurezza. Non tutte le interfacce individuate sono adatte a essere modificate; i sistemi di guida e quelli critici per la sicurezza restano fuori dalle nostre sperimentazioni.
+
+È un lavoro collettivo in continua evoluzione, non un prodotto finito né la promessa di rendere disponibile ogni singola funzione. Domande, idee, nuove scoperte e contributi sono benvenuti. Condividiamo quello che impariamo affinché chi verrà dopo non debba ripartire da zero.
+
+[Partecipa alle discussioni della community](https://github.com/ilfante/emc-wave3-community/discussions) · [Segnala un problema riproducibile](https://github.com/ilfante/emc-wave3-community/issues)
 
 ## Cosa funziona
 
