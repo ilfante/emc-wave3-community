@@ -1,5 +1,9 @@
 # EMC Wave 3 / Kaiyi X3 Pro — community infotainment tools
 
+![EMC Wave 3 Community — project cover](docs/images/emc-community-cover.jpg)
+
+*Illustrative community artwork, not a photograph of the installed system. CarPlay compatibility has not yet been independently tested.*
+
 Independent, unofficial research and small Android utilities for the AutoAI-based Android 9 head unit. Built to make steering-wheel media buttons and instrument-cluster brightness usable without replacing OEM firmware.
 
 [Italiano — documentazione completa](README.it.md) · [Technical findings](docs/technical-findings.md) · [Build and install](docs/install.md) · [Open issues](docs/open-issues.md)
@@ -20,6 +24,28 @@ After troubleshooting an infotainment system for months, we found working soluti
 | Apple CarPlay | Not yet tested independently |
 | Automatic ambient-light brightness | Not implemented in public build; position-light status is unsuitable |
 | Custom EQ restoration | Investigation only |
+
+## The two applications
+
+### EMC Steering Bridge
+
+![Steering Bridge promotional artwork](docs/images/steering-bridge-cover.jpg)
+
+<img src="apps/steering/res/mipmap-nodpi/ic_launcher.png" width="72" alt="Steering Bridge app icon">
+
+Restores the Next / Previous steering-wheel media controls for the tested AutoKit / Android Auto setup. Ottocast track changing was also observed. CarPlay remains to be tested separately.
+
+[Source code](apps/steering/) · [Installation](docs/install.md)
+
+### EMC Brightness Control
+
+![Brightness Control promotional artwork](docs/images/brightness-control-cover.jpg)
+
+<img src="apps/brightness/res/mipmap-nodpi/emc_icon.png" width="72" alt="Brightness Control app icon">
+
+Manual instrument-cluster brightness adjustment with quick day and night presets. Automatic switching is not part of this source preview.
+
+[Source code](apps/brightness/) · [Installation](docs/install.md)
 
 ## Tested platform
 

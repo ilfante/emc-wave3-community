@@ -1,5 +1,9 @@
 # EMC Wave 3 / Kaiyi X3 Pro — strumenti per l'infotainment
 
+![EMC Wave 3 Community — project cover](docs/images/emc-community-cover.jpg)
+
+*Grafica illustrativa del progetto, non una fotografia del sistema installato. La compatibilità con CarPlay non è ancora stata verificata separatamente.*
+
 Progetto indipendente e non ufficiale per l'infotainment AutoAI M01 con Android 9. Due applicazioni Android per rendere utilizzabili i comandi multimediali del volante e la luminosità del quadro strumenti senza sostituire il firmware OEM.
 
 [English — full documentation](README.md) · [Risultati tecnici](docs/technical-findings.it.md) · [Compilazione e installazione](docs/install.it.md) · [Attività future](docs/open-issues.it.md)
@@ -20,6 +24,28 @@ Dopo mesi di tentativi sono state individuate alcune soluzioni che altri proprie
 | Apple CarPlay | Da verificare separatamente |
 | Luminosità automatica | Esclusa dalla versione pubblica: stato luci di posizione inadeguato |
 | Equalizzatore Custom | Solo diagnosi |
+
+## Le due applicazioni
+
+### EMC Steering Bridge
+
+![Grafica illustrativa di Steering Bridge](docs/images/steering-bridge-cover.jpg)
+
+<img src="apps/steering/res/mipmap-nodpi/ic_launcher.png" width="72" alt="Icona di Steering Bridge">
+
+Ripristina i comandi multimediali Next / Previous del volante nella configurazione AutoKit / Android Auto verificata. Il cambio traccia ha funzionato anche con Ottocast. CarPlay rimane da verificare separatamente.
+
+[Codice sorgente](apps/steering/) · [Installazione](docs/install.it.md)
+
+### EMC Luminosità
+
+![Grafica illustrativa di EMC Luminosità](docs/images/brightness-control-cover.jpg)
+
+<img src="apps/brightness/res/mipmap-nodpi/emc_icon.png" width="72" alt="Icona di EMC Luminosità">
+
+Regolazione manuale della luminosità del quadro strumenti con preset rapidi giorno e notte. Il passaggio automatico non fa parte di questa anteprima del sorgente.
+
+[Codice sorgente](apps/brightness/) · [Installazione](docs/install.it.md)
 
 ## Piattaforma verificata
 
