@@ -4,13 +4,21 @@
 
 *Illustrative community artwork, not a photograph of the installed system. CarPlay compatibility has not yet been independently tested.*
 
-Independent, unofficial research and small Android utilities for the AutoAI-based Android 9 head unit. Built to make steering-wheel media buttons and instrument-cluster brightness usable without replacing OEM firmware.
+An independent, continuously evolving open-source research project exploring the capabilities of the EMC Wave 3 / Kaiyi X3 Pro AutoAI-based Android 9 infotainment system. The first utilities address steering-wheel media controls and instrument-cluster brightness, without replacing OEM firmware.
 
 [Italiano — documentazione completa](README.it.md) · [Technical findings](docs/technical-findings.md) · [Build and install](docs/install.md) · [Open issues](docs/open-issues.md)
 
-## Why this repository exists
+## Project vision — a starting point, not a destination
 
-After troubleshooting an infotainment system for months, we found working solutions that other owners might otherwise have to rediscover. This repository shares our own app source code, a local build procedure and the relevant interface findings. It is intended for owners and developers working on their own equipment, not as a universal compatibility claim.
+This project has no fixed feature list or predetermined endpoint. Its broader purpose is to discover, document and make accessible, wherever technically feasible and safe, the interfaces, services, events, parameters and capabilities already present in the Wave 3 infotainment system.
+
+The first two applications are practical examples: solving everyday annoyances and adding a few useful features. They are not the ultimate purpose of the project. By sharing the underlying research, interface mappings, reproducible experiments and original source code, we hope to give owners and developers a foundation for building their own integrations, automations and customizations.
+
+The idea is to turn each discovery into a starting point for the next one. New possibilities may emerge that we have not even considered yet. In that sense, imagination is the limit — within the real constraints of hardware, firmware, compatibility and safety. Not every discovered interface is suitable for modification, and driving-related or safety-critical systems are outside the scope of our experiments.
+
+This is a continuously evolving community effort, not a finished product or a promise to expose every function. Questions, independent findings, ideas and contributions are welcome. We share what we learn so that the next person does not have to start from scratch.
+
+[Join the community discussions](https://github.com/ilfante/emc-wave3-community/discussions) · [Report a reproducible issue](https://github.com/ilfante/emc-wave3-community/issues)
 
 ## What works
 
